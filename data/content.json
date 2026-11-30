@@ -1,6 +1,6 @@
 {
-  "last_updated": "30/11/2026, 12:36:18 pm IST",
-  "day_count": 13,
+  "last_updated": "30/11/2026, 12:36:49 pm IST",
+  "day_count": 14,
   "vocab": [
     {
       "day": "Day 1",
@@ -1841,6 +1841,188 @@
       "type": "Syn/Ant",
       "word": "Acquiesce",
       "meaning": "मौन स्वीकृति देना / मान लेना | Syn: Consent, Comply | Ant: Resist, Protest",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Aesthetics",
+      "meaning": "सौंदर्यशास्त्र (Principles concerned with the nature and appreciation of beauty)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Bilingual",
+      "meaning": "द्विभाषी (Speaking two languages fluently)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Charlatan",
+      "meaning": "ढोंगी / नीम-हकीम (A person falsely claiming special knowledge or skill)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Dotage",
+      "meaning": "सठियापा / बुढ़ापे की कमज़ोरी (Old age accompanied by mental weakness)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Extempore",
+      "meaning": "बिना तैयारी के दिया गया भाषण (Spoken or done without preparation)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Hypocrite",
+      "meaning": "पाखंडी / कपटी (One who pretends to have virtues they do not possess)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Notorious",
+      "meaning": "कुख्यात / बदनाम (Famous for some bad quality or deed)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "OWS",
+      "word": "Somniloquist",
+      "meaning": "नींद में बोलने वाला व्यक्ति (A person who talks in their sleep)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "A Fish Out of Water",
+      "meaning": "असहज या अनजान परिस्थिति में होना (Feeling uncomfortable in unfamiliar surroundings)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "At Sixes and Sevens",
+      "meaning": "अस्त-व्यस्त / तितर-बितर होना (In a state of total confusion or disarray)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "Bite the Dust",
+      "meaning": "धूल चाटना / हार जाना (Suffer defeat, fail, or die)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "Cross That Bridge When You Come to It",
+      "meaning": "जब मुसीबत आएगी तब देखा जाएगा (Deal with a problem only when it actually happens)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "Hit the Sack",
+      "meaning": "सोने जाना (Go to bed to sleep)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "Keep One's Chin Up",
+      "meaning": "कठिन समय में भी हिम्मत बनाए रखना (Remain cheerful and brave in difficulty)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "Once and For All",
+      "meaning": "हमेशा के लिए / अंतिम रूप से (Finally and decisively)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "Spick and Span",
+      "meaning": "साफ-सुथरा / चकाचक (Very neat, clean, and tidy)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Idiom",
+      "word": "Under One's Nose",
+      "meaning": "नाक के नीचे / बिल्कुल सामने (Directly in front of someone; easily visible)",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Abolish",
+      "meaning": "समाप्त करना / रद्द करना | Syn: Eradicate, Repeal | Ant: Establish, Retain",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Barren",
+      "meaning": "बंजर / अनुपजाऊ | Syn: Infertile, Sterile | Ant: Fertile, Productive",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Conceal",
+      "meaning": "छिपाना | Syn: Hide, Secrete | Ant: Reveal, Disclose",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Deteriorate",
+      "meaning": "बिगड़ना / क्षय होना | Syn: Worsen, Decline | Ant: Improve, Ameliorate",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Fluctuate",
+      "meaning": "उतार-चढ़ाव होना | Syn: Vary, Oscillate | Ant: Stabilize, Remain",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Ignominious",
+      "meaning": "शर्मनाक / अपमानजनक | Syn: Disgraceful, Shameful | Ant: Honorable, Glorious",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Mandatory",
+      "meaning": "अनिवार्य | Syn: Compulsory, Obligatory | Ant: Optional, Voluntary",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Paucity",
+      "meaning": "कमी / अभाव | Syn: Scarcity, Shortage | Ant: Abundance, Plenty",
+      "important": false
+    },
+    {
+      "day": "Day 14",
+      "type": "Syn/Ant",
+      "word": "Zenith",
+      "meaning": "चरम सीमा / शिखर | Syn: Peak, Pinnacle | Ant: Nadir, Bottom",
       "important": false
     }
   ],
