@@ -1,6 +1,6 @@
 {
-  "last_updated": "27/11/2026, 8:06:17 am IST",
-  "day_count": 12,
+  "last_updated": "30/11/2026, 12:36:18 pm IST",
+  "day_count": 13,
   "vocab": [
     {
       "day": "Day 1",
@@ -1750,6 +1750,97 @@
       "type": "Syn/Ant",
       "word": "Sanguine",
       "meaning": "आशावादी / प्रसन्नचित्त | Syn: Optimistic, Hopeful | Ant: Pessimistic, Gloomy",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "OWS",
+      "word": "Accomplice",
+      "meaning": "सह-अपराधी / जुर्म में साथ देने वाला (A partner in crime or wrongdoing)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "OWS",
+      "word": "Bellwether",
+      "meaning": "अग्रदूत / रुझान दिखाने वाला संकेतक (Something that leads or indicates a trend)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "OWS",
+      "word": "Convalescent",
+      "meaning": "बीमारी से धीरे-धीरे ठीक होने वाला व्यक्ति (A person recovering from an illness)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "OWS",
+      "word": "Demography",
+      "meaning": "जनसांख्यिकी (Statistical study of human populations)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "OWS",
+      "word": "Heresy",
+      "meaning": "विधर्म / प्रचलित सिद्धांत के विरुद्ध मत (Opinion contrary to orthodox doctrine)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "OWS",
+      "word": "Misogamist",
+      "meaning": "विवाह से घृणा करने वाला (A person who hates marriage)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "OWS",
+      "word": "Perennial",
+      "meaning": "चिरस्थायी / बारहमासी (Lasting or existing for a long or infinite time)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "Idiom",
+      "word": "Devil May Care",
+      "meaning": "बेपरवाह / मस्तमौला (Cheerful and reckless attitude)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "Idiom",
+      "word": "Eat Humble Pie",
+      "meaning": "अपनी गलती स्वीकार कर माफ़ी माँगना (Make a humble apology and accept humiliation)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "Idiom",
+      "word": "Get Cold Feet",
+      "meaning": "ऐन वक्त पर घबरा जाना / हिम्मत हार जाना (Suddenly become too frightened to act)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "Idiom",
+      "word": "Rule of Thumb",
+      "meaning": "व्यावहारिक नियम / अनुभव पर आधारित सिद्धांत (A practical guide based on experience)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "Idiom",
+      "word": "Weather the Storm",
+      "meaning": "कठिन परिस्थिति का सफलतापूर्वक सामना करना (Survive a crisis or difficult period safely)",
+      "important": false
+    },
+    {
+      "day": "Day 13",
+      "type": "Syn/Ant",
+      "word": "Acquiesce",
+      "meaning": "मौन स्वीकृति देना / मान लेना | Syn: Consent, Comply | Ant: Resist, Protest",
       "important": false
     }
   ],
