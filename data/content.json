@@ -1,6 +1,6 @@
 {
-  "last_updated": "30/11/2026, 12:36:49 pm IST",
-  "day_count": 14,
+  "last_updated": "2/12/2026, 8:37:33 am IST",
+  "day_count": 15,
   "vocab": [
     {
       "day": "Day 1",
@@ -2023,6 +2023,48 @@
       "type": "Syn/Ant",
       "word": "Zenith",
       "meaning": "चरम सीमा / शिखर | Syn: Peak, Pinnacle | Ant: Nadir, Bottom",
+      "important": false
+    },
+    {
+      "day": "Day 16",
+      "type": "OWS",
+      "word": "Avarice",
+      "meaning": "लालच / धनलोलुपता (Extreme greed for wealth or material gain)",
+      "important": false
+    },
+    {
+      "day": "Day 16",
+      "type": "OWS",
+      "word": "Bureaucrat",
+      "meaning": "नौकरशाह / सरकारी अधिकारी (An official in a government department)",
+      "important": false
+    },
+    {
+      "day": "Day 16",
+      "type": "OWS",
+      "word": "Hypocrisy",
+      "meaning": "पाखंड / ढोंग (Claiming moral standards one does not actually follow)",
+      "important": false
+    },
+    {
+      "day": "Day 16",
+      "type": "Idiom",
+      "word": "A Penny for Your Thoughts",
+      "meaning": "आप क्या सोच रहे हैं (A way of asking what someone is thinking)",
+      "important": false
+    },
+    {
+      "day": "Day 16",
+      "type": "Idiom",
+      "word": "Cut to the Chase",
+      "meaning": "सीधे मुद्दे की बात पर आना (Come to the main point without wasting time)",
+      "important": false
+    },
+    {
+      "day": "Day 16",
+      "type": "Idiom",
+      "word": "Let Sleeping Dogs Lie",
+      "meaning": "गड़े मुर्दे न उखाड़ना (Avoid interfering in a peaceful situation)",
       "important": false
     }
   ],
