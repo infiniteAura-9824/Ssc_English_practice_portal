@@ -1,6 +1,6 @@
 {
-  "last_updated": "7/12/2026, 1:27:30 pm IST",
-  "day_count": 16,
+  "last_updated": "7/12/2026, 1:28:29 pm IST",
+  "day_count": 17,
   "vocab": [
     {
       "day": "Day 1",
@@ -2079,6 +2079,13 @@
       "type": "OWS",
       "word": "Euphemism",
       "meaning": "कठोर बात को कोमल शब्दों में कहना (A mild expression substituted for a harsh one)",
+      "important": false
+    },
+    {
+      "day": "Day 19",
+      "type": "OWS",
+      "word": "Euthanasia",
+      "meaning": "इच्छामृत्यु / सुखमृत्यु (Painless killing of a patient suffering from an incurable disease)",
       "important": false
     }
   ],
