@@ -1,6 +1,6 @@
 {
-  "last_updated": "8/12/2026, 6:52:03 am IST",
-  "day_count": 17,
+  "last_updated": "10/12/2026, 2:05:19 pm IST",
+  "day_count": 18,
   "vocab": [
     {
       "day": "Day 1",
@@ -2086,6 +2086,139 @@
       "type": "OWS",
       "word": "Euthanasia",
       "meaning": "इच्छामृत्यु / सुखमृत्यु (Painless killing of a patient suffering from an incurable disease)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Ambidexterity",
+      "meaning": "उभयहस्तता (The ability to use both hands equally well)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Convalescence",
+      "meaning": "स्वास्थ्य-लाभ की अवधि (Time spent recovering from an illness or medical treatment)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Entomology",
+      "meaning": "कीट विज्ञान (The scientific study of insects)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Exoneration",
+      "meaning": "दोषमुक्ति / आरोप से बरी होना (Officially absolving someone from blame or charges)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Gerontology",
+      "meaning": "वृद्धावस्था विज्ञान (The scientific study of old age and ageing)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Lexicographer",
+      "meaning": "कोशकार (A person who compiles dictionaries)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Monotheism",
+      "meaning": "एकेश्वरवाद (The belief that there is only one God)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Philately",
+      "meaning": "डाक-टिकट संग्रहण (The collection and study of postage stamps)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "OWS",
+      "word": "Teetotaller",
+      "meaning": "पूर्णतः मद्यत्यागी (A person who never drinks alcohol)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Idiom",
+      "word": "Achilles' Heel",
+      "meaning": "कमज़ोर पहलू / दुखती रग (A vulnerable point despite overall strength)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Idiom",
+      "word": "At One's Wits' End",
+      "meaning": "बुद्धि काम न करना / अत्यंत परेशान होना (Completely puzzled and not knowing what to do)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Idiom",
+      "word": "Cry Wolf",
+      "meaning": "झूठा शोर मचाना (Raise a false alarm repeatedly)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Idiom",
+      "word": "Feather One's Own Nest",
+      "meaning": "अपने पद का लाभ उठाकर अपना घर भरना (Enrich oneself dishonestly using one's position)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Idiom",
+      "word": "Throw Cold Water On",
+      "meaning": "किसी योजना पर पानी फेरना / हतोत्साहित करना (Discourage or be negative about a plan)",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Syn/Ant",
+      "word": "Abridge",
+      "meaning": "संक्षिप्त करना / छोटा करना | Syn: Shorten, Condense | Ant: Expand, Lengthen",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Syn/Ant",
+      "word": "Blithe",
+      "meaning": "प्रसन्नचित्त / बेफिक्र | Syn: Cheerful, Carefree | Ant: Morose, Sullen",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Syn/Ant",
+      "word": "Coerce",
+      "meaning": "मजबूर करना / दबाव डालना | Syn: Compel, Force | Ant: Persuade, Coax",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Syn/Ant",
+      "word": "Dwindle",
+      "meaning": "कम होना / घटना | Syn: Diminish, Shrink | Ant: Increase, Escalate",
+      "important": false
+    },
+    {
+      "day": "Day 23",
+      "type": "Syn/Ant",
+      "word": "Enigmatic",
+      "meaning": "रहस्यमय / पहेली जैसा | Syn: Mysterious, Cryptic | Ant: Clear, Transparent",
       "important": false
     }
   ],
