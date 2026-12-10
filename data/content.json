@@ -1,6 +1,6 @@
 {
-  "last_updated": "10/12/2026, 2:05:19 pm IST",
-  "day_count": 18,
+  "last_updated": "10/12/2026, 2:05:58 pm IST",
+  "day_count": 19,
   "vocab": [
     {
       "day": "Day 1",
@@ -2219,6 +2219,181 @@
       "type": "Syn/Ant",
       "word": "Enigmatic",
       "meaning": "रहस्यमय / पहेली जैसा | Syn: Mysterious, Cryptic | Ant: Clear, Transparent",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Abattoir",
+      "meaning": "कसाईखाना / बूचड़खाना (A slaughterhouse where animals are killed for food)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Botany",
+      "meaning": "वनस्पति विज्ञान (The scientific study of plants)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Cynic",
+      "meaning": "निंदक / मानव-स्वभाव पर संदेह करने वाला (One who believes people act purely out of self-interest)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Dipsomaniac",
+      "meaning": "शराबी / मद्यव्यसनी (A person with an uncontrollable craving for alcohol)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Gluttony",
+      "meaning": "पेटूपन / अत्यधिक भोजन करने की आदत (Habitual greed or excess in eating)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Horticulture",
+      "meaning": "बागवानी / उद्यान विज्ञान (The art or practice of garden cultivation)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Imposter",
+      "meaning": "बहरूपिया / ढोंगी (A person who pretends to be someone else to deceive)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Matriarchy",
+      "meaning": "मातृसत्तात्मक व्यवस्था (A society or government ruled by women)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "OWS",
+      "word": "Ornithology",
+      "meaning": "पक्षी विज्ञान (The scientific study of birds)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Idiom",
+      "word": "A Close Shave",
+      "meaning": "बाल-बाल बचना (A narrow escape from danger or disaster)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Idiom",
+      "word": "Apple of Discord",
+      "meaning": "झगड़े की जड़ / विवाद का कारण (Something that causes strife or rivalry)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Idiom",
+      "word": "At Loggerheads",
+      "meaning": "असहमत होना / तनातनी होना (In violent dispute or strong disagreement)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Idiom",
+      "word": "Cock and Bull Story",
+      "meaning": "मनगढ़ंत कहानी / झूठी बात (An absurd or fabricated tale)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Idiom",
+      "word": "Dark Horse",
+      "meaning": "छुपा रुस्तम (An unexpected winner about whom little was known)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Idiom",
+      "word": "French Leave",
+      "meaning": "बिना अनुमति के अनुपस्थित रहना (Absence from work or duty without permission)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Idiom",
+      "word": "White Elephant",
+      "meaning": "महंगी परंतु बेकार वस्तु / सफ़ेद हाथी (A costly yet useless possession)",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Abhor",
+      "meaning": "घृणा करना / नफ़रत करना | Syn: Detest, Loathe | Ant: Adore, Cherish",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Baffle",
+      "meaning": "चकरा देना / उलझाना | Syn: Perplex, Bewilder | Ant: Clarify, Enlighten",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Callow",
+      "meaning": "अनुभवहीन / कच्चा | Syn: Immature, Inexperienced | Ant: Mature, Sophisticated",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Deference",
+      "meaning": "सम्मान / आदर | Syn: Respect, Reverence | Ant: Disrespect, Contempt",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Flimsy",
+      "meaning": "कमज़ोर / तुच्छ | Syn: Fragile, Feeble | Ant: Sturdy, Substantial",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Grumble",
+      "meaning": "बड़बड़ाना / शिकायत करना | Syn: Complain, Murmur | Ant: Praise, Compliment",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Hinder",
+      "meaning": "बाधा डालना | Syn: Impede, Obstruct | Ant: Facilitate, Expedite",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Jovial",
+      "meaning": "हँसमुख / आनंदित | Syn: Cheerful, Merry | Ant: Morose, Gloomy",
+      "important": false
+    },
+    {
+      "day": "Day 22",
+      "type": "Syn/Ant",
+      "word": "Vigilant",
+      "meaning": "सतर्क / चौकन्ना | Syn: Watchful, Alert | Ant: Negligent, Heedless",
       "important": false
     }
   ],
